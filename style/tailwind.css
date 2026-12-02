@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Couleurs du thème (valeurs R G B) */
+:root,
+[data-theme="dark"] {
+  --bg: 12 12 13;
+  --panel: 17 17 19;
+  --line: 42 42 46;
+  --fg: 230 230 230;
+  --muted: 138 138 143;
+  --accent: 30 144 214;
+  --ok: 34 197 94;
+  --grid: rgba(255, 255, 255, 0.025);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: 245 245 244;
+  --panel: 255 255 255;
+  --line: 212 212 216;
+  --fg: 24 24 27;
+  --muted: 113 113 122;
+  --accent: 11 114 181;
+  --ok: 21 128 61;
+  --grid: rgba(0, 0, 0, 0.04);
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: rgb(var(--fg));
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+@keyframes cursor-blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.cursor-blink {
+  animation: cursor-blink 1s infinite;
+}

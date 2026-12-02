@@ -1,0 +1,258 @@
+{
+  "name": "QUENTIN JAMES",
+  "handle": "quentin",
+  "title": "Knowledge seeker",
+  "about": "A developer driven by technology, creativity, and curiosity. From C# and Angular to Rust and artificial intelligence, I enjoy exploring new technologies, solving complex problems, and turning ideas into meaningful projects. Always eager to learn, experiment, and build something new.",
+  "neofetch": [
+    {
+      "label": "OS",
+      "value": "Quentin OS (btw)"
+    },
+    {
+      "label": "Kernel",
+      "value": "Développeur"
+    },
+    {
+      "label": "Packages",
+      "value": "C#, .NET, Angular, TypeScript, Python"
+    },
+    {
+      "label": "Shell",
+      "value": "Backend · Frontend · AI"
+    },
+    {
+      "label": "Theme",
+      "value": "Dark · Terminal"
+    }
+  ],
+  "projects": [
+    {
+      "name": "VPNCsharp",
+      "description": "Windows VPN client with a WPF interface: server list by country, connect/disconnect through Windows dial-up (rasdial) and PowerShell, saved servers and logs. MVVM architecture.",
+      "url": "https://github.com/Quentin-James/VPNCsharp",
+      "tags": [
+        "C#",
+        ".NET 10",
+        "WPF",
+        "MVVM"
+      ]
+    },
+    {
+      "name": "PronoteProject",
+      "description": "School management API (students, teachers, classes, grades, absences) in a layered architecture: API, Business, DataAccess with repositories, Identity and Mapperly.",
+      "url": "https://github.com/Quentin-James/PronoteProject",
+      "tags": [
+        "C#",
+        ".NET 9",
+        "Minimal API",
+        "EF Core",
+        "SQL Server"
+      ]
+    },
+    {
+      "name": "Back_C-_exakis",
+      "description": "Backend built at Exakis Nelite: generic repositories, dependency injection, Minimal API, unit tests with xUnit and Moq, and an Azure DevOps pipeline.",
+      "url": "https://github.com/Quentin-James/Back_C-_exakis",
+      "tags": [
+        "C#",
+        ".NET 9",
+        "xUnit",
+        "Azure Pipelines"
+      ]
+    },
+    {
+      "name": "BackendB3Workshop",
+      "description": "REST API to manage users, sensors and measurements, with secure authentication (BCrypt password hashing) and full CRUD.",
+      "url": "https://github.com/Quentin-James/BackendB3Workshop",
+      "tags": [
+        "C#",
+        ".NET 9",
+        "PostgreSQL",
+        "EF Core"
+      ]
+    },
+    {
+      "name": "crochetStudio",
+      "description": "Personal crochet studio: design a garment, compute its full pattern from your own gauge and inspect it in interactive 3D. Local-first, works offline.",
+      "url": "https://github.com/Quentin-James/crochetStudio",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Dexie"
+      ]
+    },
+    {
+      "name": "fastApiMspr",
+      "description": "AI microservice giving personalised nutrition and training recommendations: food image recognition and text generation via Hugging Face, with PostgreSQL and MongoDB.",
+      "url": "https://github.com/Quentin-James/fastApiMspr",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Hugging Face",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "pythonMistral",
+      "description": "FastAPI service that generates architecture diagrams with Mistral AI and exports them as formatted PDFs, with an Ionic/Angular front-end.",
+      "url": "https://github.com/Quentin-James/pythonMistral",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Mistral AI",
+        "Ionic"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "C#",
+      "category": "Backend",
+      "proficiency": "Advanced",
+      "proficiency_level": 85,
+      "url": "https://learn.microsoft.com/dotnet/csharp/"
+    },
+    {
+      "title": ".NET",
+      "category": "Backend",
+      "proficiency": "Advanced",
+      "proficiency_level": 80,
+      "url": "https://dotnet.microsoft.com/"
+    },
+    {
+      "title": "Entity Framework",
+      "category": "Backend",
+      "proficiency": "Advanced",
+      "proficiency_level": 75,
+      "url": "https://learn.microsoft.com/ef/core/"
+    },
+    {
+      "title": "Python",
+      "category": "Backend",
+      "proficiency": "Intermediate",
+      "proficiency_level": 65,
+      "url": "https://www.python.org/"
+    },
+    {
+      "title": "FastAPI",
+      "category": "Backend",
+      "proficiency": "Intermediate",
+      "proficiency_level": 60,
+      "url": "https://fastapi.tiangolo.com/"
+    },
+    {
+      "title": "Java",
+      "category": "Backend",
+      "proficiency": "Intermediate",
+      "proficiency_level": 50,
+      "url": "https://dev.java/"
+    },
+    {
+      "title": "PHP",
+      "category": "Backend",
+      "proficiency": "Intermediate",
+      "proficiency_level": 45,
+      "url": "https://www.php.net/"
+    },
+    {
+      "title": "Rust",
+      "category": "Backend",
+      "proficiency": "Learning",
+      "proficiency_level": 35,
+      "url": "https://www.rust-lang.org/"
+    },
+    {
+      "title": "Angular",
+      "category": "Frontend",
+      "proficiency": "Advanced",
+      "proficiency_level": 75,
+      "url": "https://angular.dev/"
+    },
+    {
+      "title": "TypeScript",
+      "category": "Frontend",
+      "proficiency": "Advanced",
+      "proficiency_level": 75,
+      "url": "https://www.typescriptlang.org/"
+    },
+    {
+      "title": "React",
+      "category": "Frontend",
+      "proficiency": "Intermediate",
+      "proficiency_level": 60,
+      "url": "https://react.dev/"
+    },
+    {
+      "title": "HTML / CSS",
+      "category": "Frontend",
+      "proficiency": "Advanced",
+      "proficiency_level": 80,
+      "url": "https://developer.mozilla.org/"
+    },
+    {
+      "title": "SQL Server",
+      "category": "Data & AI",
+      "proficiency": "Advanced",
+      "proficiency_level": 70,
+      "url": "https://www.microsoft.com/sql-server"
+    },
+    {
+      "title": "PostgreSQL",
+      "category": "Data & AI",
+      "proficiency": "Intermediate",
+      "proficiency_level": 65,
+      "url": "https://www.postgresql.org/"
+    },
+    {
+      "title": "MongoDB",
+      "category": "Data & AI",
+      "proficiency": "Intermediate",
+      "proficiency_level": 50,
+      "url": "https://www.mongodb.com/"
+    },
+    {
+      "title": "Mistral AI",
+      "category": "Data & AI",
+      "proficiency": "Intermediate",
+      "proficiency_level": 55,
+      "url": "https://mistral.ai/"
+    },
+    {
+      "title": "Git",
+      "category": "Tools",
+      "proficiency": "Advanced",
+      "proficiency_level": 75,
+      "url": "https://git-scm.com/"
+    },
+    {
+      "title": "Azure DevOps",
+      "category": "Tools",
+      "proficiency": "Intermediate",
+      "proficiency_level": 50,
+      "url": "https://azure.microsoft.com/products/devops"
+    },
+    {
+      "title": "Windows",
+      "category": "Tools",
+      "proficiency": "Advanced",
+      "proficiency_level": 80,
+      "url": "https://www.microsoft.com/windows"
+    }
+  ],
+  "certifications": [],
+  "contacts": [
+    {
+      "contact_type": "gmail",
+      "link": "mailto:jamesquentin46@gmail.com"
+    },
+    {
+      "contact_type": "github",
+      "link": "https://github.com/Quentin-James"
+    },
+    {
+      "contact_type": "linkedin",
+      "link": "https://www.linkedin.com/in/quentin-james-/"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Build Rust / Trunk
+/target
+/dist
+
+# Binaire Trunk téléchargé par Vercel au build
+/trunk
+
+# Vercel
+.vercel
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Divers
+*.log
+.env
+.env.local
