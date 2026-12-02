@@ -1,0 +1,23 @@
+# Netlify doit compiler le site Rust avec Trunk avant de le publier.
+# Sans ce fichier, Netlify publie l'index.html brut : page blanche.
+
+[build]
+  publish = "dist"
+  command = """
+    set -e
+    if ! command -v rustup >/dev/null 2>&1; then
+      curl https://sh.rustup.rs -sSf | sh -s -- -y --profile minimal
+    fi
+    export PATH="$HOME/.cargo/bin:$PATH"
+    rustup toolchain install stable --profile minimal
+    rustup default stable
+    rustup target add wasm32-unknown-unknown
+    curl -sSL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-musl.tar.gz | tar -xz
+    ./trunk build --release
+  """
+
+# Toute URL inconnue renvoie vers l'app (la page 404 est gérée par Leptos)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
